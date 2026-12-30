@@ -56,8 +56,8 @@
 
 	const skills: Skill[] = [
 		{ name: 'Flutter & Dart', mastery: 'High', icon: 'mobile' },
-		{ name: 'Svelte & SvelteKit', mastery: 'High', icon: 'globe' },
-		{ name: 'Python (FastAPI & ML)', mastery: 'Medium', icon: 'terminal' },
+		{ name: 'Svelte & SvelteKit', mastery: 'Medium', icon: 'globe' },
+		{ name: 'Python (FastAPI & ML)', mastery: 'High', icon: 'terminal' },
 		{ name: 'TypeScript / JavaScript', mastery: 'High', icon: 'code' },
 		{ name: '.NET & C#', mastery: 'Low', icon: 'code' },
 		{ name: 'PostgreSQL & Databases', mastery: 'Medium', icon: 'database' },
@@ -183,9 +183,9 @@
 				</h2>
 
 				<p class="mt-6 max-w-2xl text-base leading-relaxed text-section2/90 sm:text-lg">
-					Passionate developer with 2+ years of experience engineering mobile apps with Flutter,
-					responsive frontends with Svelte, and high-performance backend systems with Python
-					FastAPI.
+					Passionate fullstack developer with 2+ years of experience engineering mobile apps with
+					Flutter, responsive frontends with Svelte, and high-performance backend systems with
+					Python FastAPI.
 				</p>
 
 				<div class="mt-8 flex flex-wrap items-center gap-4">
@@ -441,7 +441,7 @@
 					</h2>
 				</div>
 
-				<div class="flex items-center gap-2">
+				<!-- <div class="flex items-center gap-2">
 					{#each projectList as _, idx}
 						<button
 							type="button"
@@ -452,7 +452,7 @@
 								: 'w-2 bg-section1/40 hover:bg-section1'}"
 						></button>
 					{/each}
-				</div>
+				</div> -->
 			</div>
 
 			<div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
